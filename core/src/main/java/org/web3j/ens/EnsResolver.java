@@ -221,7 +221,7 @@ public class EnsResolver {
                     }
                 }
 
-                if (!WalletUtils.isValidAddress(resolvedName)) {
+                if (WalletUtils.isValidAddress(resolvedName)) {
                     throw new EnsResolutionException(
                             "Unable to resolve address for name: " + ensName);
                 } else {
