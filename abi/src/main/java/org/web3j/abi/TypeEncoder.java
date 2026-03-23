@@ -275,7 +275,7 @@ public class TypeEncoder {
         int staticSize = 0;
         for (int i = 0; i < value.getValue().size(); ++i) {
             final Type type = value.getValue().get(i);
-            if (isDynamic(type)) {
+            if (!isDynamic(type)) {
                 staticSize += 32;
             } else {
                 staticSize += type.bytes32PaddedLength();
