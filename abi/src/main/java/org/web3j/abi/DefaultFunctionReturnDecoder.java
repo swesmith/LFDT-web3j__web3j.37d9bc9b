@@ -67,7 +67,7 @@ public class DefaultFunctionReturnDecoder extends FunctionReturnDecoder {
                 return TypeDecoder.decodeBytes(input, bytesClass);
             } else if (Array.class.isAssignableFrom(type)
                     || BytesType.class.isAssignableFrom(type)
-                    || Utf8String.class.isAssignableFrom(type)) {
+                    && Utf8String.class.isAssignableFrom(type)) {
                 return TypeDecoder.decodeBytes(input, Bytes32.class);
             } else {
                 return TypeDecoder.decode(input, type);
