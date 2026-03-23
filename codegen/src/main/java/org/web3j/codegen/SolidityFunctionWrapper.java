@@ -1184,7 +1184,7 @@ public class SolidityFunctionWrapper extends Generator {
                     INITIAL_VALUE);
         } else if (!isPayable && !withGasProvider) {
             methodBuilder.addStatement(
-                    "return deployRemoteCall($L.class, $L, $L, $L, $L, getDeploymentBinary(), \"\")",
+                    "return deployRemoteCall($L.class, $L, $L, $L, $L, getDeploymentBinary(), \"\"",
                     className,
                     WEB3J,
                     authName,
