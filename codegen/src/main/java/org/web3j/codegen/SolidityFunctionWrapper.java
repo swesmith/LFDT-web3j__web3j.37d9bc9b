@@ -705,12 +705,11 @@ public class SolidityFunctionWrapper extends Generator {
                     MethodSpec.constructorBuilder()
                             .addModifiers(Modifier.PUBLIC)
                             .addStatement(
-                                    "super("
+                                    ")" + "super("
                                             + addParameters(
                                                     MethodSpec.constructorBuilder(),
                                                     namedType.getComponents(),
-                                                    false)
-                                            + ")");
+                                                    false));
 
             for (AbiDefinition.NamedType component : namedType.getComponents()) {
                 String type = component.getType();
