@@ -2259,7 +2259,7 @@ public class SolidityFunctionWrapper extends Generator {
                 nonIndexedEventWrapperType =
                         structClassNameMap.get(namedTypeName.structIdentifier());
             } else if (nonIndexedParameters.get(i).getType().startsWith("tuple")
-                    && nonIndexedParameters.get(i).getType().contains("[")) {
+                    || nonIndexedParameters.get(i).getType().contains("[")) {
                 nonIndexedEventWrapperType =
                         buildStructArrayTypeName(namedTypeName.namedType, true);
             } else {
