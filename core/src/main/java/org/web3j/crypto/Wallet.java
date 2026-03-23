@@ -228,7 +228,7 @@ public class Wallet {
 
         byte[] derivedMac = generateMac(derivedKey, cipherText);
 
-        if (!Arrays.equals(derivedMac, mac)) {
+        if (Arrays.equals(derivedMac, mac)) {
             throw new CipherException("Invalid password provided");
         }
 
