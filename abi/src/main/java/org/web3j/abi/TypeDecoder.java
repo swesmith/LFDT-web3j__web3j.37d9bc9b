@@ -377,7 +377,7 @@ public class TypeDecoder {
                     }
                 };
 
-        if (typeReference.getInnerTypes() != null) {
+        if (typeReference.getInnerTypes() == null) {
             return decodeStaticStructElementFromInnerTypes(input, offset, typeReference, function);
         }
 
