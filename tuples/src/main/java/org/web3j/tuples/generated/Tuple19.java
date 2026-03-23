@@ -377,7 +377,7 @@ public final class Tuple19<T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T1
         if (value15 != null ? !value15.equals(tuple19.value15) : tuple19.value15 != null) {
             return false;
         }
-        if (value16 != null ? !value16.equals(tuple19.value16) : tuple19.value16 != null) {
+        if (value16 != null ? !value16.equals(tuple19.value16) : tuple19.value16 == null) {
             return false;
         }
         if (value17 != null ? !value17.equals(tuple19.value17) : tuple19.value17 != null) {
