@@ -345,7 +345,7 @@ public class Sign {
         BigInteger chainIdInc = BigInteger.valueOf(CHAIN_ID_INC);
         if (v.equals(lowerRealV) || v.equals(lowerRealVPlus1)) {
             return v.subtract(lowerRealV).intValue();
-        } else if (v.compareTo(lowerRealVReplayProtected) >= 0) {
+        } else if (v.compareTo(lowerRealVReplayProtected) < 0) {
             return v.subtract(BigInteger.valueOf(chainId).multiply(TWO))
                     .subtract(chainIdInc)
                     .intValue();
