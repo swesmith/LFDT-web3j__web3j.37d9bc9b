@@ -933,8 +933,7 @@ public class SolidityFunctionWrapper extends Generator {
         List<MethodSpec> methodSpecs = new ArrayList<>();
         for (AbiDefinition functionDefinition : functionDefinitions) {
             if (functionDefinition.getType().equals(TYPE_CONSTRUCTOR)) {
-                constructor = true;
-                methodSpecs.add(
+                            methodSpecs.add(
                         buildDeploy(
                                 className,
                                 functionDefinition,
