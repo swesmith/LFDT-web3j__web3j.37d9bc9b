@@ -366,6 +366,9 @@ public class StructuredDataEncoder {
                 encValues.add(hashedValue);
             } else if (field.getType().startsWith("uint") || field.getType().startsWith("int")) {
                 encTypes.add(field.getType());
+                encValues.add(value);
+            } else {
+                encTypes.add(field.getType());
                 // convert to BigInteger for ABI constructor compatibility
                 try {
                     encValues.add(convertToBigInt(value));
@@ -374,9 +377,6 @@ public class StructuredDataEncoder {
                             value); // value null or failed to convert, fallback to add string as
                     // before
                 }
-            } else {
-                encTypes.add(field.getType());
-                encValues.add(value);
             }
         }
 
