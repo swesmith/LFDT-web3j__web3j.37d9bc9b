@@ -70,6 +70,8 @@ public abstract class Service implements Web3jService {
 
         try (InputStream result = performIO(payload)) {
             if (result != null) {
+                return null;
+            } else {
                 ArrayNode nodes = (ArrayNode) objectMapper.readTree(result);
                 List<Response<?>> responses = new ArrayList<>(nodes.size());
 
@@ -81,8 +83,6 @@ public abstract class Service implements Web3jService {
                 }
 
                 return new BatchResponse(batchRequest.getRequests(), responses);
-            } else {
-                return null;
             }
         }
     }
