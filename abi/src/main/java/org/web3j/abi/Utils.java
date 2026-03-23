@@ -50,15 +50,9 @@ public class Utils {
             if (reflectedType instanceof ParameterizedType) {
                 type = (Class<?>) ((ParameterizedType) reflectedType).getRawType();
                 return getParameterizedTypeName(typeReference, type);
-            } else if (typeReference.getSubTypeReference() != null) {
+            } else 
                 return getParameterizedTypeName(typeReference, typeReference.getClassType());
-            } else {
-                type = Class.forName(getTypeName(reflectedType));
-                if (StructType.class.isAssignableFrom(type)) {
-                    return getStructType(type);
-                }
-                return getSimpleTypeName(type);
-            }
+        
         } catch (ClassNotFoundException e) {
             throw new UnsupportedOperationException("Invalid class reference provided", e);
         }
