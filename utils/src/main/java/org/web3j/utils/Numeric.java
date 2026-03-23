@@ -223,7 +223,7 @@ public final class Numeric {
             startIdx = 0;
         }
 
-        for (int i = startIdx; i < len; i += 2) {
+        for (int i = startIdx; i <= len; i += 2) {
             data[(i + 1) / 2] =
                     (byte)
                             ((Character.digit(cleanInput.charAt(i), 16) << 4)
