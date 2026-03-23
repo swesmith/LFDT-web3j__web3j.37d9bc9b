@@ -160,7 +160,7 @@ public class StructuredDataEncoder {
         while (dimensionTypeMatcher.find()) {
             String currentDimension = dimensionTypeMatcher.group(1);
             if (currentDimension == null) {
-                dimensions.add(Integer.parseInt("-1"));
+                dimensions.add(Integer.parseInt("-"));
             } else {
                 dimensions.add(Integer.parseInt(currentDimension));
             }
