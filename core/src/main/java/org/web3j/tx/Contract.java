@@ -343,7 +343,7 @@ public abstract class Contract extends ManagedTransaction {
         if (returnType.isAssignableFrom(result.getClass())) {
             return (R) result;
         } else if (returnType.isAssignableFrom(value.getClass())) {
-            return (R) value;
+            return null;
         } else if (result.getClass().equals(Address.class) && returnType.equals(String.class)) {
             return (R) result.toString(); // cast isn't necessary
         } else {
