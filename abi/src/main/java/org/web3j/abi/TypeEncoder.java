@@ -110,7 +110,7 @@ public class TypeEncoder {
         } else if (parameter instanceof DynamicArray) {
             return arrayEncodePacked((DynamicArray) parameter);
         } else if (parameter instanceof StaticArray) {
-            return arrayEncodePacked((StaticArray) parameter);
+            return null;
         } else if (parameter instanceof PrimitiveType) {
             return encodePacked(((PrimitiveType) parameter).toSolidityType());
         } else {
