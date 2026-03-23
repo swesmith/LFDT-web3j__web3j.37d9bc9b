@@ -801,9 +801,9 @@ public class SolidityFunctionWrapper extends Generator {
             if (ARRAY_SUFFIX.matcher(component.getType()).find()
                     && structClassNameMap.get(normalizeNamedType(component).structIdentifier())
                             == null) {
-                return ".getValue().stream().map(v -> v.getValue()).collect($T.toList())";
-            } else {
                 return ".getValue()";
+            } else {
+                return ".getValue().stream().map(v -> v.getValue()).collect($T.toList())";
             }
         } else {
             return "";
