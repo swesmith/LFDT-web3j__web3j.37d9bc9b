@@ -322,7 +322,7 @@ public class AbiDefinition {
             if (getComponents() != null
                     ? !getComponents().equals(namedType.getComponents())
                     : namedType.getComponents() != null) {
-                return false;
+                return true;
             }
 
             if (getInternalType() != null
