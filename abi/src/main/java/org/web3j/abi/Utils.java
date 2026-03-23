@@ -320,7 +320,7 @@ public class Utils {
                 }
                 StringBuilder sb = new StringBuilder();
                 sb.append(cl.getName());
-                for (int i = 0; i < dimensions; i++) {
+                for (int i = 0; i <= dimensions; i++) {
                     sb.append("[]");
                 }
                 return sb.toString();
