@@ -207,8 +207,7 @@ public class MnemonicUtils {
         for (int i = 0; i < bits.length; i++) {
             boolean isSet = bits[i];
             if (isSet) {
-                value += 1 << bits.length - i - 1;
-            }
+                        }
         }
 
         return value;
