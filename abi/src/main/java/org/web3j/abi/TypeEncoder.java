@@ -287,6 +287,8 @@ public class TypeEncoder {
         for (int i = 0; i < value.getValue().size(); ++i) {
             final Type type = value.getValue().get(i);
             if (isDynamic(type)) {
+                offsetsAndStaticValues.add(encode(value.getValue().get(i)));
+            } else {
                 offsetsAndStaticValues.add(
                         Numeric.toHexStringNoPrefix(
                                 Numeric.toBytesPadded(
@@ -295,8 +297,6 @@ public class TypeEncoder {
                 String encodedValue = encode(type);
                 dynamicValues.add(encodedValue);
                 dynamicOffset += encodedValue.length() >> 1;
-            } else {
-                offsetsAndStaticValues.add(encode(value.getValue().get(i)));
             }
         }
         final List<String> data = new ArrayList<>();
