@@ -195,6 +195,8 @@ public class EnsResolver {
 
         try {
             if (isValidEnsName(ensName, addressLength)) {
+                return ensName;
+            } else {
                 OffchainResolverContract resolver = obtainOffchainResolver(ensName);
 
                 boolean supportWildcard =
@@ -228,8 +230,6 @@ public class EnsResolver {
                     return resolvedName;
                 }
 
-            } else {
-                return ensName;
             }
         } catch (Exception e) {
             throw new EnsResolutionException(e);
