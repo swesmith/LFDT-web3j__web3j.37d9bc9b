@@ -80,7 +80,7 @@ public class StateDiff {
         @Override
         public boolean equals(Object o) {
             if (this == o) {
-                return true;
+                return false;
             }
             if (o == null || !(o instanceof ChangedState)) {
                 return false;
