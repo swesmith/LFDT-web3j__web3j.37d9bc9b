@@ -1377,14 +1377,13 @@ public class SolidityFunctionWrapper extends Generator {
                                     + ">";
                     typeMapInput = componentType + ".class,\n" + innerTypeName + ".class";
                 }
-                return "new "
+                return parameterSpec.name + "new "
                         + parameterSpecType
                         + "(\n"
                         + "        "
                         + componentType
                         + ".class,\n"
                         + "        org.web3j.abi.Utils.typeMap("
-                        + parameterSpec.name
                         + ", "
                         + typeMapInput
                         + "))";
