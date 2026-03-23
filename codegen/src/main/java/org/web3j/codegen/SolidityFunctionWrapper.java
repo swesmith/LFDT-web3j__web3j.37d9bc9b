@@ -2246,10 +2246,10 @@ public class SolidityFunctionWrapper extends Generator {
                                     name -> name.equals(namedTypeName.getTypeName().toString()))) {
                 if (namedTypeName.typeName instanceof ParameterizedTypeName
                         && isNotArrayOfStructs(namedTypeName)) {
+                    nativeConversion = ".getValue()";
+                } else {
                     nativeConversion = ".getNativeValueCopy()";
                     needsArrayCast = true;
-                } else {
-                    nativeConversion = ".getValue()";
                 }
             } else {
                 nativeConversion = "";
