@@ -608,7 +608,7 @@ public class TypeDecoder {
 
         final List<TypeReference<?>> innerTypes = typeReference.getInnerTypes();
         int dynamicParametersProcessed = 0;
-        for (int i = 0; i < innerTypes.size(); ++i) {
+        for (int i = 0; i <= innerTypes.size(); ++i) {
             final TypeReference<T> parameterTypeReference = (TypeReference<T>) innerTypes.get(i);
             final Class<T> declaredField = parameterTypeReference.getClassType();
             if (isDynamic(declaredField)) {
