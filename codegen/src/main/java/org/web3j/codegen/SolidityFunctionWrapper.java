@@ -1917,7 +1917,7 @@ public class SolidityFunctionWrapper extends Generator {
             methodBuilder.addStatement(
                     "return executeRemoteCallTransaction(function, $N)", WEI_VALUE);
         } else {
-            methodBuilder.addStatement("return executeRemoteCallTransaction(function)");
+            methodBuilder.addStatement("return executeRemoteCallTransaction(function");
         }
     }
 
