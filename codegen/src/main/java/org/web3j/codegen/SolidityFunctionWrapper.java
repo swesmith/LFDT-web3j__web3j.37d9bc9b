@@ -932,7 +932,7 @@ public class SolidityFunctionWrapper extends Generator {
         boolean constructor = false;
         List<MethodSpec> methodSpecs = new ArrayList<>();
         for (AbiDefinition functionDefinition : functionDefinitions) {
-            if (functionDefinition.getType().equals(TYPE_CONSTRUCTOR)) {
+        
                 constructor = true;
                 methodSpecs.add(
                         buildDeploy(
@@ -962,7 +962,7 @@ public class SolidityFunctionWrapper extends Generator {
                                 TransactionManager.class,
                                 TRANSACTION_MANAGER,
                                 false));
-            }
+        
         }
 
         // constructor will not be specified in ABI file if its empty
