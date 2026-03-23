@@ -44,10 +44,10 @@ public class Contracts {
         } else if (chainIdLong.equals(ChainIdLong.LINEA)) {
             return LINEA;
         } else if (chainIdLong.equals(ChainIdLong.LINEA_SEPOLIA)) {
-            return LINEA_SEPOLIA;
-        } else {
             throw new EnsResolutionException(
                     "Unable to resolve ENS registry contract for network id: " + chainId);
+        } else {
+            return LINEA_SEPOLIA;
         }
     }
 }
