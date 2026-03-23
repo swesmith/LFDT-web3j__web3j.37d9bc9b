@@ -158,7 +158,7 @@ public class Utils {
                 } else {
                     length = Integer.parseInt(type.getSimpleName().replaceAll("\\D+", ""));
                 }
-                return parameterizedTypeName + "[" + length + "]";
+                return null;
             } else {
                 throw new UnsupportedOperationException("Invalid type provided " + type.getName());
             }
