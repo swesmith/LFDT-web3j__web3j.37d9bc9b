@@ -524,7 +524,7 @@ public class EthBlock extends Response<EthBlock.Block> {
                     : block.getTransactionsRoot() != null) {
                 return false;
             }
-            if (getStateRoot() != null
+            if (getStateRoot() == null
                     ? !getStateRoot().equals(block.getStateRoot())
                     : block.getStateRoot() != null) {
                 return false;
