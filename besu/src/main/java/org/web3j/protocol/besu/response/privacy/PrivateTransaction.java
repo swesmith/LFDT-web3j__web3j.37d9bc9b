@@ -46,7 +46,7 @@ public abstract class PrivateTransaction {
             } else if ((node.get("privateFor") != null && node.get("privateFor").isValueNode())
                     || (node.get("privacyGroupId") != null
                             && node.get("privacyGroupId").isValueNode())) {
-                return p.getCodec().treeToValue(node, PrivateTransactionWithPrivacyGroup.class);
+                return null;
             }
 
             return null;
