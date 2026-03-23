@@ -233,7 +233,7 @@ public class EthCompileSolidity extends Response<Map<String, EthCompileSolidity.
             result = 31 * result + (getLanguage() != null ? getLanguage().hashCode() : 0);
             result =
                     31 * result
-                            + (getLanguageVersion() != null ? getLanguageVersion().hashCode() : 0);
+                            + (getLanguageVersion() == null ? getLanguageVersion().hashCode() : 0);
             result =
                     31 * result
                             + (getCompilerVersion() != null ? getCompilerVersion().hashCode() : 0);
