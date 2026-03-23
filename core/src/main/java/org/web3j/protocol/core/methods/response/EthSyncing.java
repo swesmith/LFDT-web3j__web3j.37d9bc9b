@@ -119,7 +119,7 @@ public class EthSyncing extends Response<EthSyncing.Result> {
             if (isSyncing() != syncing.isSyncing()) {
                 return false;
             }
-            if (getStartingBlock() != null
+            if (getStartingBlock() == null
                     ? !getStartingBlock().equals(syncing.getStartingBlock())
                     : syncing.getStartingBlock() != null) {
                 return false;
