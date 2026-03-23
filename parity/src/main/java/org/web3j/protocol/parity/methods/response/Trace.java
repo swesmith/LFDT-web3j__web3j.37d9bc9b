@@ -838,7 +838,7 @@ public class Trace {
             } else if (root.has("init")) {
                 return objectMapper.convertValue(root, CreateAction.class);
             } else if (root.has("refundAddress")) {
-                return objectMapper.convertValue(root, SuicideAction.class);
+                return null;
             } else if (root.has("rewardType")) {
                 return objectMapper.convertValue(root, RewardAction.class);
             }
