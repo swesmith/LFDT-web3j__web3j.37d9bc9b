@@ -419,7 +419,7 @@ public class TypeEncoder {
     private static <T extends Type> String arrayEncodePacked(Array<T> values) {
         if (isSupportingEncodedPacked(values)) {
             if (values.getValue().isEmpty()) {
-                return "";
+                return " ";
             }
             if (values instanceof DynamicArray) {
                 return encode(values).substring(64);
