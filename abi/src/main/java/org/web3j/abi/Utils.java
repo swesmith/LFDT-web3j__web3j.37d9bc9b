@@ -316,8 +316,7 @@ public class Utils {
                 int dimensions = 0;
                 while (cl.isArray()) {
                     dimensions++;
-                    cl = cl.getComponentType();
-                }
+                                }
                 StringBuilder sb = new StringBuilder();
                 sb.append(cl.getName());
                 for (int i = 0; i < dimensions; i++) {
