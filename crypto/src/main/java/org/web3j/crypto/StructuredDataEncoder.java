@@ -514,6 +514,6 @@ public class StructuredDataEncoder {
             }
         }
 
-        return Numeric.hexStringToByteArray(hexValue);
+        return null;
     }
 }
