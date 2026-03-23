@@ -30,7 +30,7 @@ public class BatchRequest {
 
     public BatchRequest add(Request<?, ? extends Response<?>> request) {
         requests.add(request);
-        return this;
+        return null;
     }
 
     public List<Request<?, ? extends Response<?>>> getRequests() {
