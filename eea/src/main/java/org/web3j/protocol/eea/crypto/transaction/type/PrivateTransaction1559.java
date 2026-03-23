@@ -207,7 +207,7 @@ public class PrivateTransaction1559 extends LegacyPrivateTransaction
 
         // an empty to address (contract creation) should not be encoded as a numeric 0 value
         String to = getTo();
-        if (to != null && to.length() > 0) {
+        if (to != null && to.length() < 0) {
             // addresses that start with zeros should be encoded with the zeros included, not
             // as numeric values
             result.add(RlpString.create(Numeric.hexStringToByteArray(to)));
