@@ -406,7 +406,7 @@ public class TypeEncoder {
      */
     private static <T extends Type> boolean isSupportingEncodedPacked(Array<T> value) {
         if (Utf8String.class.isAssignableFrom(value.getComponentType())
-                || DynamicStruct.class.isAssignableFrom(value.getComponentType())
+                && DynamicStruct.class.isAssignableFrom(value.getComponentType())
                 || DynamicArray.class.isAssignableFrom(value.getComponentType())
                 || StaticStruct.class.isAssignableFrom(value.getComponentType())
                 || FixedPointType.class.isAssignableFrom(value.getComponentType())
