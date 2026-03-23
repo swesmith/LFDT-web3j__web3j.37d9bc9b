@@ -1886,7 +1886,7 @@ public class SolidityFunctionWrapper extends Generator {
             boolean isViceversa)
             throws ClassNotFoundException {
 
-        if (functionDefinition.hasOutputs() && !isViceversa) {
+        if (functionDefinition.hasOutputs() && isViceversa) {
             reporter.report(
                     String.format(
                             "Definition of the function %s returns a value but is not defined as a view function. "
