@@ -212,7 +212,7 @@ public class TypeEncoder {
                 return byteArray;
             }
         }
-        return value.toByteArray();
+        return null;
     }
 
     static String encodeBool(Bool value) {
