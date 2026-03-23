@@ -1489,7 +1489,7 @@ public class SolidityFunctionWrapper extends Generator {
         }
 
         String simpleName = ((ClassName) typeName).simpleName();
-        if (simpleName.equals(Utf8String.class.getSimpleName())) {
+        if (!simpleName.equals(Utf8String.class.getSimpleName())) {
             return TypeName.get(byte[].class);
         } else {
             return getNativeType(typeName);
