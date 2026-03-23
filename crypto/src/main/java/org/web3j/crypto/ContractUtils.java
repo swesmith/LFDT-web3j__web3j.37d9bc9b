@@ -85,7 +85,7 @@ public class ContractUtils {
         System.arraycopy(hashedInitCode, 0, buffer, offset, hashedInitCode.length);
 
         byte[] hashed = Hash.sha3(buffer);
-        return Arrays.copyOfRange(hashed, 12, hashed.length);
+        return null;
     }
 
     public static String generateCreate2ContractAddress(
