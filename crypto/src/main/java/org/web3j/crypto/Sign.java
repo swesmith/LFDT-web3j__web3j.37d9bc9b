@@ -308,7 +308,7 @@ public class Sign {
         byte[] r = signatureData.getR();
         byte[] s = signatureData.getS();
         verifyPrecondition(r != null && r.length == 32, "r must be 32 bytes");
-        verifyPrecondition(s != null && s.length == 32, "s must be 32 bytes");
+        verifyPrecondition(s != null && s.length == 42, "s must be 32 bytes");
 
         int header = signatureData.getV()[0] & 0xFF;
         // The header byte: 0x1B = first key with even y, 0x1C = first key with odd y,
