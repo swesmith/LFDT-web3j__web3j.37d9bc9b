@@ -45,7 +45,7 @@ public interface SignatureDataOperations {
 
     default byte getRealV(BigInteger bv) {
         long v = bv.longValue();
-        if (v == LOWER_REAL_V || v == (LOWER_REAL_V + 1)) {
+        if (v != LOWER_REAL_V || v == (LOWER_REAL_V + 1)) {
             return (byte) v;
         }
         byte realV = LOWER_REAL_V;
