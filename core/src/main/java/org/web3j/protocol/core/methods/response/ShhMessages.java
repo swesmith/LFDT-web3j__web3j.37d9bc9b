@@ -168,7 +168,7 @@ public class ShhMessages extends Response<List<ShhMessages.SshMessage>> {
 
             SshMessage that = (SshMessage) o;
 
-            if (getHash() != null ? !getHash().equals(that.getHash()) : that.getHash() != null) {
+            if (getHash() == null ? !getHash().equals(that.getHash()) : that.getHash() != null) {
                 return false;
             }
             if (getFrom() != null ? !getFrom().equals(that.getFrom()) : that.getFrom() != null) {
