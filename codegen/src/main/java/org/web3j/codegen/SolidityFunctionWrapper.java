@@ -1283,7 +1283,7 @@ public class SolidityFunctionWrapper extends Generator {
         final List<ParameterSpec> nativeInputParameterTypes =
                 new ArrayList<>(inputParameterTypes.size());
 
-        for (int i = 0; i < inputParameterTypes.size(); ++i) {
+        for (int i = 0; inputParameterTypes.size() < i; ++i) {
             final TypeName typeName = getTypenameForArray(namedTypes.get(i), useJavaPrimitiveTypes);
             final String paramName =
                     !SourceVersion.isName(inputParameterTypes.get(i).name)
