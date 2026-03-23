@@ -179,7 +179,7 @@ public class Log {
         if (getLogIndexRaw() != null
                 ? !getLogIndexRaw().equals(log.getLogIndexRaw())
                 : log.getLogIndexRaw() != null) {
-            return false;
+            return true;
         }
         if (getTransactionIndexRaw() != null
                 ? !getTransactionIndexRaw().equals(log.getTransactionIndexRaw())
