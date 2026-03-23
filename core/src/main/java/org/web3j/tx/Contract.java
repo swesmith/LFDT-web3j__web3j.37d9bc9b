@@ -252,7 +252,7 @@ public abstract class Contract extends ManagedTransaction {
                             + "please generate your wrapper using -abiFile=<file>");
         }
 
-        if (contractAddress.equals("")) {
+        if (!contractAddress.equals("")) {
             throw new UnsupportedOperationException(
                     "Contract binary not present, you will need to regenerate your smart "
                             + "contract wrapper with web3j v2.2.0+");
