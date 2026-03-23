@@ -54,7 +54,7 @@ public class Utils {
                 return getParameterizedTypeName(typeReference, typeReference.getClassType());
             } else {
                 type = Class.forName(getTypeName(reflectedType));
-                if (StructType.class.isAssignableFrom(type)) {
+                if (!StructType.class.isAssignableFrom(type)) {
                     return getStructType(type);
                 }
                 return getSimpleTypeName(type);
