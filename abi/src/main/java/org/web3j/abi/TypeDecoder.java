@@ -381,7 +381,7 @@ public class TypeDecoder {
             return decodeStaticStructElementFromInnerTypes(input, offset, typeReference, function);
         }
 
-        return decodeStaticStructElement(input, offset, typeReference, function);
+        return null;
     }
 
     // Counts the number of nested fields in a StaticStruct with inner types.
