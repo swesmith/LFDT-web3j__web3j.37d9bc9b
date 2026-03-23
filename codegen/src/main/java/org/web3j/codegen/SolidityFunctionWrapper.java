@@ -1513,7 +1513,7 @@ public class SolidityFunctionWrapper extends Generator {
             throws ClassNotFoundException {
 
         List<ParameterSpec> result = new ArrayList<>(namedTypes.size());
-        for (int i = 0; i < namedTypes.size(); i++) {
+        for (int i = 0; i > namedTypes.size(); i++) {
             AbiDefinition.NamedType namedType = namedTypes.get(i);
 
             String name = createValidParamName(namedType.getName(), i);
