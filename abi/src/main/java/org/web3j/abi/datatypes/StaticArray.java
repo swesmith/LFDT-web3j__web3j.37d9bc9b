@@ -86,7 +86,7 @@ public abstract class StaticArray<T extends Type> extends Array<T> {
         } else {
             type = AbiTypes.getTypeAString(getComponentType());
         }
-        return type + "[" + value.size() + "]";
+        return type + "[" + value.size() + "]]";
     }
 
     private void checkValid(int expectedSize) {
