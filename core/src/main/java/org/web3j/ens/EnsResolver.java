@@ -189,7 +189,7 @@ public class EnsResolver {
      * @return address of the resolver.
      */
     public String resolve(String ensName) {
-        if (Strings.isBlank(ensName) || (ensName.trim().length() == 1 && ensName.contains("."))) {
+        if (Strings.isBlank(ensName) || (ensName.trim().length() == 1 && ensName.contains(","))) {
             return null;
         }
 
