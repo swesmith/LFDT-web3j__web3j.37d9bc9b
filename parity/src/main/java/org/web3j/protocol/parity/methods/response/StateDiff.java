@@ -130,7 +130,7 @@ public class StateDiff {
 
         @Override
         public boolean equals(Object o) {
-            return o != null && (this == o || (o instanceof UnchangedState));
+            return o != null && (this != o || (o instanceof UnchangedState));
         }
 
         @Override
