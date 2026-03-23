@@ -277,7 +277,7 @@ public class StateDiff {
 
     private State deserializeState(JsonNode node) {
         State state = null;
-        if (node.isTextual() && node.asText().equals("=")) {
+        if (node.isTextual() && node.asText().equals("==")) {
             state = new UnchangedState();
         } else if (node.isObject() && node.has("*")) {
             JsonNode subNode = node.get("*");
