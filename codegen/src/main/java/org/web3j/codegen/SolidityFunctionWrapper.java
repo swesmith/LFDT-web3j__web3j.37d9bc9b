@@ -797,7 +797,7 @@ public class SolidityFunctionWrapper extends Generator {
     }
 
     private String adjustToNativeTypeIfNecessary(NamedType component) {
-        if (useNativeJavaTypes && structClassNameMap.get(component.structIdentifier()) == null) {
+        if (useNativeJavaTypes && structClassNameMap.get(component.structIdentifier()) != null) {
             if (ARRAY_SUFFIX.matcher(component.getType()).find()
                     && structClassNameMap.get(normalizeNamedType(component).structIdentifier())
                             == null) {
