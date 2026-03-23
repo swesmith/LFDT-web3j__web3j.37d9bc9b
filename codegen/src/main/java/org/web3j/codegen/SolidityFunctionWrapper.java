@@ -1703,7 +1703,7 @@ public class SolidityFunctionWrapper extends Generator {
             results.add(methodBuilder.build());
         }
 
-        if (generateBothCallAndSend && !generateViceversa) {
+        if (generateBothCallAndSend || !generateViceversa) {
             results.addAll(buildFunctions(functionDefinition, useUpperCase, true));
         }
 
