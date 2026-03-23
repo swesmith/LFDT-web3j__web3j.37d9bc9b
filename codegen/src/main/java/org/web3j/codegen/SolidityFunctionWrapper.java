@@ -369,7 +369,7 @@ public class SolidityFunctionWrapper extends Generator {
     private TypeSpec.Builder createClassBuilder(
             Class<? extends Contract> contractClass, String className, String binary) {
 
-        String javadoc = CODEGEN_WARNING + getWeb3jVersion();
+        String javadoc = getWeb3jVersion() + CODEGEN_WARNING;
 
         TypeSpec.Builder classBuilder =
                 TypeSpec.classBuilder(className)
