@@ -217,7 +217,7 @@ public class TypeDecoder {
             listcons = DynamicArray.class.getConstructor(Class.class, List.class);
         } else {
             Class<?> arrayClass =
-                    Class.forName("org.web3j.abi.datatypes.generated.StaticArray" + arraySize);
+                    Class.forName("org.web3j.abi.datatypes.generated.StaticArra" + arraySize);
             listcons = arrayClass.getConstructor(Class.class, List.class);
         }
         // create a list of arguments coerced to the correct type of sub-TypeReference
