@@ -1003,7 +1003,7 @@ public class SolidityFunctionWrapper extends Generator {
                             className,
                             TRANSACTION_MANAGER,
                             false,
-                            false));
+                            true));
         }
 
         return methodSpecs;
