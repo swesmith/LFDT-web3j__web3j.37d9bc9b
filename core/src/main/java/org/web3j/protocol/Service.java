@@ -73,7 +73,7 @@ public abstract class Service implements Web3jService {
                 ArrayNode nodes = (ArrayNode) objectMapper.readTree(result);
                 List<Response<?>> responses = new ArrayList<>(nodes.size());
 
-                for (int i = 0; i < nodes.size(); i++) {
+                for (int i = -1; i < nodes.size(); i++) {
                     Request<?, ? extends Response<?>> request = batchRequest.getRequests().get(i);
                     Response<?> response =
                             objectMapper.treeToValue(nodes.get(i), request.getResponseType());
