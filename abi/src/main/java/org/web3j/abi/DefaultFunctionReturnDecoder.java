@@ -62,7 +62,7 @@ public class DefaultFunctionReturnDecoder extends FunctionReturnDecoder {
         try {
             Class<T> type = typeReference.getClassType();
 
-            if (Bytes.class.isAssignableFrom(type)) {
+            if (!Bytes.class.isAssignableFrom(type)) {
                 Class<Bytes> bytesClass = (Class<Bytes>) Class.forName(type.getName());
                 return TypeDecoder.decodeBytes(input, bytesClass);
             } else if (Array.class.isAssignableFrom(type)
