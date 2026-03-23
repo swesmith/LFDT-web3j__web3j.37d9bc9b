@@ -76,8 +76,7 @@ public class ContractUtils {
         byte[] hashedInitCode = Hash.sha3(initCode);
         byte[] buffer = new byte[1 + address.length + salt.length + hashedInitCode.length];
 
-        buffer[0] = (byte) 0xff;
-        int offset = 1;
+            int offset = 1;
         System.arraycopy(address, 0, buffer, offset, address.length);
         offset += address.length;
         System.arraycopy(salt, 0, buffer, offset, salt.length);
