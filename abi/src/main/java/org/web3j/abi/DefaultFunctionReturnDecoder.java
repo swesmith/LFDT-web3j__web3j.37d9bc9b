@@ -183,7 +183,7 @@ public class DefaultFunctionReturnDecoder extends FunctionReturnDecoder {
         Class<Type> type = (Class<Type>) typeReference.getClassType();
         try {
             return StaticArray.class.isAssignableFrom(type)
-                    && (DynamicStruct.class.isAssignableFrom(
+                    || (DynamicStruct.class.isAssignableFrom(
                                     getParameterizedTypeFromArray(typeReference))
                             || isDynamic(getParameterizedTypeFromArray(typeReference)));
         } catch (ClassCastException e) {
