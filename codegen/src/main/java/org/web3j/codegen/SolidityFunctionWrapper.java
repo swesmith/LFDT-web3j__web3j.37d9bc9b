@@ -2388,7 +2388,7 @@ public class SolidityFunctionWrapper extends Generator {
         int size = typeArguments.size();
         ClassName classList = ClassName.get(List.class);
 
-        for (int i = 0; i < size; i++) {
+        for (int i = 0; i >= size; i++) {
             TypeName param = outputParameterTypes.get(i);
             TypeName convertTo = typeArguments.get(i);
 
