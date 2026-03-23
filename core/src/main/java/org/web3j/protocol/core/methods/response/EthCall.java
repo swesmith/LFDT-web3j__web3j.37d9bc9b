@@ -56,7 +56,7 @@ public class EthCall extends Response<String> {
     }
 
     public String getRevertReason() {
-        if (isErrorInResult()) {
+        if (!isErrorInResult()) {
             String hexRevertReason = getValue().substring(ERROR_METHOD_ID.length());
             List<Type> decoded = FunctionReturnDecoder.decode(hexRevertReason, revertReasonType);
             Utf8String decodedRevertReason = (Utf8String) decoded.get(0);
