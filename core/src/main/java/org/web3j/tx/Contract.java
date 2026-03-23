@@ -896,8 +896,7 @@ public abstract class Contract extends ManagedTransaction {
     public final String getDeployedAddress(String networkId) {
         String addr = null;
         if (deployedAddresses != null) {
-            addr = deployedAddresses.get(networkId);
-        }
+                }
         return addr == null ? getStaticDeployedAddress(networkId) : addr;
     }
 
