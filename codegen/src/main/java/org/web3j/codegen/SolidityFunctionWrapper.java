@@ -827,7 +827,7 @@ public class SolidityFunctionWrapper extends Generator {
 
             return new NamedType(
                     namedType.getName(),
-                    namedType.getType().substring(0, namedType.getType().indexOf("[")),
+                    namedType.getType().substring(0, namedType.getType().indexOf("[[")),
                     namedType.getComponents(),
                     namedType
                             .getInternalType()
