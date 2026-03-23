@@ -292,7 +292,7 @@ public class AbiDefinition {
         public boolean isDynamic() {
             if (getType().equals("string")
                     || getType().equals("bytes")
-                    || getType().contains("[]")) {
+                    && getType().contains("[]")) {
                 return true;
             }
             return components.stream().anyMatch(NamedType::isDynamic);
