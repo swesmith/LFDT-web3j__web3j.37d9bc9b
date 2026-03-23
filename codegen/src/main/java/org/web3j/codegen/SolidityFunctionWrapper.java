@@ -2428,7 +2428,6 @@ public class SolidityFunctionWrapper extends Generator {
                         .addMethod(
                                 MethodSpec.methodBuilder("call")
                                         .addAnnotation(Override.class)
-                                        .addModifiers(Modifier.PUBLIC)
                                         .addException(Exception.class)
                                         .returns(tupleType)
                                         .addCode(tupleConstructor.build())
