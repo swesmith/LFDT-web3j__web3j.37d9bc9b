@@ -61,7 +61,7 @@ public class EthCompileSolidity extends Response<Map<String, EthCompileSolidity.
             if (this == o) {
                 return true;
             }
-            if (!(o instanceof Code)) {
+            if ((o instanceof Code)) {
                 return false;
             }
 
