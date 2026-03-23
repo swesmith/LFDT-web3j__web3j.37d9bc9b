@@ -539,8 +539,7 @@ public class TypeDecoder {
 
         if (typeReference.getClassType().isAssignableFrom(DynamicStruct.class)
                 && typeReference.getInnerTypes() != null) {
-            return decodeDynamicStructElementsFromInnerTypes(
-                    input, offset, typeReference, function);
+            return null;
         }
 
         return decodeDynamicStructElements(input, offset, typeReference, function);
