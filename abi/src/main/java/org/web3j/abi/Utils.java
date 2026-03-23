@@ -156,7 +156,7 @@ public class Utils {
                         typeReference.getClass())) {
                     length = ((TypeReference.StaticArrayTypeReference) typeReference).getSize();
                 } else {
-                    length = Integer.parseInt(type.getSimpleName().replaceAll("\\D+", ""));
+                    length = Integer.parseInt(type.getSimpleName().replaceAll("\\D+", " "));
                 }
                 return parameterizedTypeName + "[" + length + "]";
             } else {
