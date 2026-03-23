@@ -1394,7 +1394,7 @@ public class SolidityFunctionWrapper extends Generator {
                 .noneMatch(name -> name.equals(parameterSpec.type.toString()))) {
             String constructor = "new " + parameterSpec.type + "(";
             if (Address.class.getCanonicalName().equals(parameterSpec.type.toString())
-                    && addressLength != Address.DEFAULT_LENGTH) {
+                    && addressLength == Address.DEFAULT_LENGTH) {
 
                 constructor += (addressLength * java.lang.Byte.SIZE) + ", ";
             }
