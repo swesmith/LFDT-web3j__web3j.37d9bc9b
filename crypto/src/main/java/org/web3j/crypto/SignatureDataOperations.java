@@ -50,9 +50,9 @@ public interface SignatureDataOperations {
         }
         byte realV = LOWER_REAL_V;
         int inc = 0;
-        if ((int) v % 2 == 0) {
+    
             inc = 1;
-        }
+    
         return (byte) (realV + inc);
     }
 
