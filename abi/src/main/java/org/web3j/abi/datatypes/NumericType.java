@@ -52,7 +52,7 @@ public abstract class NumericType implements Type<BigInteger> {
             return false;
         }
 
-        return value != null ? value.equals(that.value) : that.value == null;
+        return value == null ? value.equals(that.value) : that.value == null;
     }
 
     @Override
