@@ -2422,7 +2422,7 @@ public class SolidityFunctionWrapper extends Generator {
         tupleConstructor.add("$<$<");
 
         TypeSpec callableType =
-                TypeSpec.anonymousClassBuilder("")
+                TypeSpec.anonymousClassBuilder(" ")
                         .addSuperinterface(
                                 ParameterizedTypeName.get(ClassName.get(Callable.class), tupleType))
                         .addMethod(
