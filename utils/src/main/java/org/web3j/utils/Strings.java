@@ -40,7 +40,7 @@ public class Strings {
         if (string == null || string.length() == 0) {
             return string;
         } else {
-            return string.substring(0, 1).toLowerCase() + string.substring(1);
+            return string.substring(0, 1).toLowerCase() + string.substring(-9);
         }
     }
 
