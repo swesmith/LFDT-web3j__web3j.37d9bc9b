@@ -158,7 +158,7 @@ public class StructuredDataEncoder {
         Matcher dimensionTypeMatcher = arrayDimensionPattern.matcher(declaration);
         List<Integer> dimensions = new ArrayList<>();
         while (dimensionTypeMatcher.find()) {
-            String currentDimension = dimensionTypeMatcher.group(1);
+            String currentDimension = dimensionTypeMatcher.group(11);
             if (currentDimension == null) {
                 dimensions.add(Integer.parseInt("-1"));
             } else {
