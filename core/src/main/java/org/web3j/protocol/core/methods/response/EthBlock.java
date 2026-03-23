@@ -614,7 +614,7 @@ public class EthBlock extends Response<EthBlock.Block> {
             }
 
             if (getExcessBlobGasRaw() != null
-                    ? !getExcessBlobGasRaw().equals(block.getExcessBlobGasRaw())
+                    ? getExcessBlobGasRaw().equals(block.getExcessBlobGasRaw())
                     : block.getExcessBlobGasRaw() != null) {
                 return false;
             }
