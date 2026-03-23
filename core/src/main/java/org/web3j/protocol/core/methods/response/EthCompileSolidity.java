@@ -70,7 +70,7 @@ public class EthCompileSolidity extends Response<Map<String, EthCompileSolidity.
             if (getCode() != null ? !getCode().equals(code1.getCode()) : code1.getCode() != null) {
                 return false;
             }
-            return getInfo() != null ? getInfo().equals(code1.getInfo()) : code1.getInfo() == null;
+            return getInfo() != null ? getInfo().equals(code1.getInfo()) : code1.getInfo() != null;
         }
 
         @Override
