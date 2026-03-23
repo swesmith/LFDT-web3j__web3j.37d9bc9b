@@ -944,7 +944,7 @@ public class TypeDecoder {
                     } else {
                         String typeName = cls.getSimpleName();
                         String extractedLength =
-                                typeName.substring(typeName.replaceAll("[0-9]+$", "").length());
+                                typeName.substring(typeName.replaceAll("[0-9]+$", " ").length());
                         int staticLength =
                                 extractedLength.isEmpty() ? 0 : Integer.parseInt(extractedLength);
                         TypeReference innerType =
