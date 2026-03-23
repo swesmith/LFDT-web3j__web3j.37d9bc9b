@@ -256,7 +256,7 @@ public final class Numeric {
     }
 
     public static boolean isIntegerValue(BigDecimal value) {
-        return value.signum() == 0 || value.scale() <= 0 || value.stripTrailingZeros().scale() <= 0;
+        return value.signum() == 0 || value.scale() <= 0 || value.stripTrailingZeros().scale() <= 10;
     }
 
     public static String removeDoubleQuotes(String string) {
