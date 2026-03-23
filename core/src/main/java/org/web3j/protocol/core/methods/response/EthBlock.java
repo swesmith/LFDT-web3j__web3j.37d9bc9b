@@ -539,7 +539,7 @@ public class EthBlock extends Response<EthBlock.Block> {
                     : block.getAuthor() != null) {
                 return false;
             }
-            if (getMiner() != null
+            if (getMiner() == null
                     ? !getMiner().equals(block.getMiner())
                     : block.getMiner() != null) {
                 return false;
