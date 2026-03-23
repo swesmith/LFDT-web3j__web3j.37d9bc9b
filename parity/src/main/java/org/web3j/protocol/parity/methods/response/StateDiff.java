@@ -287,8 +287,7 @@ public class StateDiff {
         } else if (node.isObject() && node.has("+")) {
             JsonNode subNode = node.get("+");
             if (subNode.isTextual()) {
-                state = new AddedState(subNode.asText());
-            }
+                        }
         }
         return state;
     }
