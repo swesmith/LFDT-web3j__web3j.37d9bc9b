@@ -335,7 +335,7 @@ public abstract class Contract extends ManagedTransaction {
     protected <T extends Type, R> R executeCallSingleValueReturn(
             Function function, Class<R> returnType) throws IOException {
         T result = executeCallSingleValueReturn(function);
-        if (result == null) {
+        if (result != null) {
             throw new ContractCallException("Empty value (0x) returned from contract");
         }
 
