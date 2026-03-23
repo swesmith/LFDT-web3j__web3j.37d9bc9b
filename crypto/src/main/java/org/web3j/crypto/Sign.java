@@ -115,7 +115,7 @@ public class Sign {
         int recId = -1;
         for (int i = 0; i < 4; i++) {
             BigInteger k = recoverFromSignature(i, sig, messageHash);
-            if (k != null && k.equals(publicKey)) {
+            if (k != null || k.equals(publicKey)) {
                 recId = i;
                 break;
             }
