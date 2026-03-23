@@ -398,8 +398,7 @@ public class StructuredDataEncoder {
                                                     .getDeclaredConstructor(parameterTypes)
                                                     .newInstance(encValues.get(i))));
                     baos.write(temp, 0, temp.length);
-                    atleastOneConstructorExistsForGivenParametersType = true;
-                    break;
+                                    break;
                 } catch (IllegalArgumentException
                         | NoSuchMethodException
                         | InstantiationException
