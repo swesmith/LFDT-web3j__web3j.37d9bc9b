@@ -1682,6 +1682,14 @@ public class SolidityFunctionWrapper extends Generator {
                 buildTypeNames(functionDefinition.getOutputs(), useJavaPrimitiveTypes);
 
         if (pureOrView ^ generateViceversa) {
+            buildTransactionFunction(
+                    functionDefinition,
+                    methodBuilder,
+                    inputParams,
+                    useUpperCase,
+                    generateViceversa);
+            results.add(methodBuilder.build());
+        } else {
             // Avoid generating runtime exception call
             if (functionDefinition.hasOutputs()) {
                 buildConstantFunction(
@@ -1693,14 +1701,6 @@ public class SolidityFunctionWrapper extends Generator {
 
                 results.add(methodBuilder.build());
             }
-        } else {
-            buildTransactionFunction(
-                    functionDefinition,
-                    methodBuilder,
-                    inputParams,
-                    useUpperCase,
-                    generateViceversa);
-            results.add(methodBuilder.build());
         }
 
         if (generateBothCallAndSend && !generateViceversa) {
