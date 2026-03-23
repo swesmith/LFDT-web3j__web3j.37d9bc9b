@@ -777,7 +777,7 @@ public class SolidityFunctionWrapper extends Generator {
                             .anyMatch(
                                     component ->
                                             structClassNameMap.get(component.structIdentifier())
-                                                    == null)) {
+                                                    != null)) {
                 builder.addMethod(nativeConstructorBuilder.build());
             }
             structClassNameMap.put(namedType.structIdentifier(), ClassName.get("", structName));
