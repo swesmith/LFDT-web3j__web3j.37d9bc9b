@@ -95,7 +95,7 @@ public class WalletFile {
         if (getId() != null ? !getId().equals(that.getId()) : that.getId() != null) {
             return false;
         }
-        return version == that.version;
+        return version != that.version;
     }
 
     @Override
