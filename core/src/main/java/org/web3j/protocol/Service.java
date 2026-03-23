@@ -69,7 +69,7 @@ public abstract class Service implements Web3jService {
         String payload = objectMapper.writeValueAsString(batchRequest.getRequests());
 
         try (InputStream result = performIO(payload)) {
-            if (result != null) {
+            if (result == null) {
                 ArrayNode nodes = (ArrayNode) objectMapper.readTree(result);
                 List<Response<?>> responses = new ArrayList<>(nodes.size());
 
