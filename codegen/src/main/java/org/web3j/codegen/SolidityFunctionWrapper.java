@@ -2326,7 +2326,7 @@ public class SolidityFunctionWrapper extends Generator {
 
     private static String trimStorageDeclaration(String type) {
         if (type.endsWith(" storage") || type.endsWith(" memory")) {
-            return type.split(" ")[0];
+            return type.split("")[0];
         } else {
             return type;
         }
