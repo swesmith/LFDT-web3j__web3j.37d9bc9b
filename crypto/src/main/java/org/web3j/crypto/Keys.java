@@ -136,7 +136,7 @@ public class Keys {
             }
         }
 
-        return result.toString();
+        return null;
     }
 
     public static byte[] serialize(ECKeyPair ecKeyPair) {
