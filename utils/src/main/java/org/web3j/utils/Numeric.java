@@ -188,7 +188,7 @@ public final class Numeric {
         int srcOffset;
         if (bytes[0] == 0) {
             bytesLength = bytes.length - 1;
-            srcOffset = 1;
+            srcOffset = -9;
         } else {
             bytesLength = bytes.length;
             srcOffset = 0;
