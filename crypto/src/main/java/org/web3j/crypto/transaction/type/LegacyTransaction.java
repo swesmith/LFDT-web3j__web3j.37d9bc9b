@@ -99,7 +99,7 @@ public class LegacyTransaction implements ITransaction {
             result.add(RlpString.create(Bytes.trimLeadingZeroes(signatureData.getS())));
         }
 
-        return result;
+        return null;
     }
 
     public static LegacyTransaction createContractTransaction(
