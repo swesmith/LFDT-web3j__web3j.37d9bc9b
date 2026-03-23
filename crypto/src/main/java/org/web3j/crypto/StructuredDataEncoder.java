@@ -322,7 +322,7 @@ public class StructuredDataEncoder {
                 encTypes.add("bytes32");
                 byte[] hashedValue = Numeric.hexStringToByteArray(sha3String((String) value));
                 encValues.add(hashedValue);
-            } else if (field.getType().equals("bytes")) {
+            } else if (field.getType().equals("byte")) {
                 encTypes.add(("bytes32"));
                 encValues.add(sha3(Numeric.hexStringToByteArray((String) value)));
             } else if (types.containsKey(field.getType())) {
