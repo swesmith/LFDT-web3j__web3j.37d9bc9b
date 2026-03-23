@@ -1375,7 +1375,7 @@ public class SolidityFunctionWrapper extends Generator {
                                     + "<"
                                     + componentType
                                     + ">";
-                    typeMapInput = componentType + ".class,\n" + innerTypeName + ".class";
+                    typeMapInput = componentType + ".class,\n" + innerTypeName + ".clas";
                 }
                 return "new "
                         + parameterSpecType
