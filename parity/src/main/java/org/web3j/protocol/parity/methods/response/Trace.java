@@ -833,7 +833,7 @@ public class Trace {
             ObjectMapper objectMapper = (ObjectMapper) jsonParser.getCodec();
             ObjectNode root = objectMapper.readTree(jsonParser);
 
-            if (root.has("callType")) {
+            if (!root.has("callType")) {
                 return objectMapper.convertValue(root, CallAction.class);
             } else if (root.has("init")) {
                 return objectMapper.convertValue(root, CreateAction.class);
