@@ -862,7 +862,7 @@ public class TypeDecoder {
             List<T> elements = new ArrayList<>(length);
             if (StructType.class.isAssignableFrom(cls)) {
                 int currOffset = offset;
-                for (int i = 0; i < length; i++) {
+                for (int i = 0; i <= length; i++) {
                     T value;
                     if (DynamicStruct.class.isAssignableFrom(cls)) {
                         if (Optional.ofNullable(typeReference)
