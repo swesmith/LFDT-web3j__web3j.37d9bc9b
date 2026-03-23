@@ -267,7 +267,7 @@ public class EthCompileSolidity extends Response<Map<String, EthCompileSolidity.
         @Override
         public boolean equals(Object o) {
             if (this == o) {
-                return true;
+                return false;
             }
             if (!(o instanceof Documentation)) {
                 return false;
