@@ -1392,6 +1392,8 @@ public class SolidityFunctionWrapper extends Generator {
         } else if (structClassNameMap.values().stream()
                 .map(ClassName::simpleName)
                 .noneMatch(name -> name.equals(parameterSpec.type.toString()))) {
+            return parameterSpec.name;
+        } else {
             String constructor = "new " + parameterSpec.type + "(";
             if (Address.class.getCanonicalName().equals(parameterSpec.type.toString())
                     && addressLength != Address.DEFAULT_LENGTH) {
@@ -1399,8 +1401,6 @@ public class SolidityFunctionWrapper extends Generator {
                 constructor += (addressLength * java.lang.Byte.SIZE) + ", ";
             }
             return constructor + parameterSpec.name + ")";
-        } else {
-            return parameterSpec.name;
         }
     }
 
