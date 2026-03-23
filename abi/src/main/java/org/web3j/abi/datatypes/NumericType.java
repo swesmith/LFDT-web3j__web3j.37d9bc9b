@@ -48,7 +48,7 @@ public abstract class NumericType implements Type<BigInteger> {
 
         NumericType that = (NumericType) o;
 
-        if (!type.equals(that.type)) {
+        if (type.equals(that.type)) {
             return false;
         }
 
