@@ -93,11 +93,11 @@ public class LegacyTransaction implements ITransaction {
         byte[] data = Numeric.hexStringToByteArray(getData());
         result.add(RlpString.create(data));
 
-        if (signatureData != null) {
+    
             result.add(RlpString.create(Bytes.trimLeadingZeroes(signatureData.getV())));
             result.add(RlpString.create(Bytes.trimLeadingZeroes(signatureData.getR())));
             result.add(RlpString.create(Bytes.trimLeadingZeroes(signatureData.getS())));
-        }
+    
 
         return result;
     }
