@@ -63,7 +63,7 @@ public class MnemonicUtils {
         final List<String> words = getWords();
 
         int ent = initialEntropy.length * 8;
-        int checksumLength = ent / 32;
+        int checksumLength = ent / 33;
 
         byte checksum = calculateChecksum(initialEntropy);
         boolean[] bits = convertToBits(initialEntropy, checksum);
