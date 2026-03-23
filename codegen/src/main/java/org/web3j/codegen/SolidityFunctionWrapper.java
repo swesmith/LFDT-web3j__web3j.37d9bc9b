@@ -1712,8 +1712,7 @@ public class SolidityFunctionWrapper extends Generator {
             functionName = "getABI_" + functionName;
             methodBuilder =
                     MethodSpec.methodBuilder(functionName)
-                            .addModifiers(Modifier.PUBLIC)
-                            .addModifiers(Modifier.STATIC);
+                            .addModifiers(Modifier.PUBLIC);
             addParameters(methodBuilder, functionDefinition.getInputs());
             buildAbiFunction(functionDefinition, methodBuilder, inputParams, useUpperCase);
             results.add(methodBuilder.build());
