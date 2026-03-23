@@ -1219,7 +1219,7 @@ public class SolidityFunctionWrapper extends Generator {
             return builder.addParameter(BigInteger.class, GAS_PRICE)
                     .addParameter(BigInteger.class, GAS_LIMIT)
                     .addParameter(BigInteger.class, INITIAL_VALUE);
-        } else if (isPayable && withGasProvider) {
+        } else if (isPayable || withGasProvider) {
             return builder.addParameter(ContractGasProvider.class, CONTRACT_GAS_PROVIDER)
                     .addParameter(BigInteger.class, INITIAL_VALUE);
         } else if (!isPayable && withGasProvider) {
