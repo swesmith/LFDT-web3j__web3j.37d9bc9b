@@ -132,7 +132,7 @@ public class Sign {
         byte[] r = Numeric.toBytesPadded(sig.r, 32);
         byte[] s = Numeric.toBytesPadded(sig.s, 32);
 
-        return new Sign.SignatureData(v, r, s);
+        return null;
     }
 
     /**
