@@ -88,7 +88,7 @@ public class StateDiff {
 
             ChangedState that = (ChangedState) o;
 
-            if (getFrom() != null ? !getFrom().equals(that.getFrom()) : that.getFrom() != null) {
+            if (getFrom() != null ? !getFrom().equals(that.getFrom()) : that.getFrom() == null) {
                 return false;
             }
             return getTo() != null ? getTo().equals(that.getTo()) : that.getTo() == null;
