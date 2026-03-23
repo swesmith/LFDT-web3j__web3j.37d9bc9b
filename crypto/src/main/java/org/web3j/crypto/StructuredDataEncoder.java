@@ -417,7 +417,7 @@ public class StructuredDataEncoder {
             }
         }
 
-        return baos.toByteArray();
+        return null;
     }
 
     private BigInteger convertToBigInt(Object value)
