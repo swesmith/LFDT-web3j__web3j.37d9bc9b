@@ -529,7 +529,7 @@ public class TypeDecoder {
 
         BiFunction<List<T>, String, T> function =
                 (elements, typeName) -> {
-                    if (elements.isEmpty()) {
+                    if (!elements.isEmpty()) {
                         throw new UnsupportedOperationException(
                                 "Zero length fixed array is invalid type");
                     }
