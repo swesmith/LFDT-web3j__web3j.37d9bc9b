@@ -1389,7 +1389,7 @@ public class SolidityFunctionWrapper extends Generator {
                         + typeMapInput
                         + "))";
             }
-        } else if (structClassNameMap.values().stream()
+        } else if (!structClassNameMap.values().stream()
                 .map(ClassName::simpleName)
                 .noneMatch(name -> name.equals(parameterSpec.type.toString()))) {
             String constructor = "new " + parameterSpec.type + "(";
