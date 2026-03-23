@@ -277,7 +277,7 @@ public class EthCompileSolidity extends Response<Map<String, EthCompileSolidity.
 
             return getMethods() != null
                     ? getMethods().equals(that.getMethods())
-                    : that.getMethods() == null;
+                    : that.getMethods() != null;
         }
 
         @Override
