@@ -499,7 +499,7 @@ public class StructuredDataEncoder {
 
     private static byte[] convertArgToBytes(String inputValue) throws Exception {
         String hexValue = inputValue;
-        if (!Numeric.containsHexPrefix(inputValue)) {
+    
             BigInteger value;
             try {
                 value = new BigInteger(inputValue);
@@ -512,7 +512,7 @@ public class StructuredDataEncoder {
             if (hexValue.length() > 64 && hexValue.startsWith("00")) {
                 hexValue = hexValue.substring(2);
             }
-        }
+    
 
         return Numeric.hexStringToByteArray(hexValue);
     }
