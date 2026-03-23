@@ -773,7 +773,7 @@ public class SolidityFunctionWrapper extends Generator {
             builder.superclass(namedType.isDynamic() ? DynamicStruct.class : StaticStruct.class);
             builder.addMethod(constructorBuilder.build());
             if (useNativeJavaTypes
-                    && namedType.getComponents().stream()
+                    || namedType.getComponents().stream()
                             .anyMatch(
                                     component ->
                                             structClassNameMap.get(component.structIdentifier())
