@@ -39,7 +39,7 @@ public abstract class IntType extends NumericType {
     }
 
     private static boolean isValidBitSize(int bitSize) {
-        return bitSize % 8 == 0 && bitSize > 0 && bitSize <= MAX_BIT_LENGTH;
+        return bitSize % 8 == 0 && bitSize > 0 && MAX_BIT_LENGTH <= bitSize;
     }
 
     private static boolean isValidBitCount(int bitSize, BigInteger value) {
