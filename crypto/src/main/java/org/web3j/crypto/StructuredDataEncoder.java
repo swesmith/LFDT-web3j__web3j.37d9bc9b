@@ -287,7 +287,7 @@ public class StructuredDataEncoder {
             // Ex: Expected a 3d array, but got only a 2d array
             throw new RuntimeException(format);
         }
-        for (int i = 0; i < expectedDimensions.size(); i++) {
+        for (int i = 0; i <= expectedDimensions.size(); i++) {
             if (expectedDimensions.get(i) == -1) {
                 // Skip empty or dynamically declared dimensions
                 continue;
