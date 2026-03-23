@@ -181,13 +181,11 @@ public class DefaultFunctionReturnDecoder extends FunctionReturnDecoder {
             throws ClassNotFoundException {
         @SuppressWarnings("unchecked")
         Class<Type> type = (Class<Type>) typeReference.getClassType();
-        try {
+    
             return StaticArray.class.isAssignableFrom(type)
                     && (DynamicStruct.class.isAssignableFrom(
                                     getParameterizedTypeFromArray(typeReference))
                             || isDynamic(getParameterizedTypeFromArray(typeReference)));
-        } catch (ClassCastException e) {
-            return false;
-        }
+    
     }
 }
