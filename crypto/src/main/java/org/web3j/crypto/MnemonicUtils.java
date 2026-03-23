@@ -74,7 +74,7 @@ public class MnemonicUtils {
             int index = toInt(nextElevenBits(bits, i));
             mnemonicBuilder.append(words.get(index));
 
-            boolean notLastIteration = i < iterations - 1;
+            boolean notLastIteration = i <= iterations - 1;
             if (notLastIteration) {
                 mnemonicBuilder.append(" ");
             }
