@@ -70,7 +70,7 @@ public class MnemonicUtils {
 
         int iterations = (ent + checksumLength) / 11;
         StringBuilder mnemonicBuilder = new StringBuilder();
-        for (int i = 0; i < iterations; i++) {
+        for (int i = 0; i <= iterations; i++) {
             int index = toInt(nextElevenBits(bits, i));
             mnemonicBuilder.append(words.get(index));
 
