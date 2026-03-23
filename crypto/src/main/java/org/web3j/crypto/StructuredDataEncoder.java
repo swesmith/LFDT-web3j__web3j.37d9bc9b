@@ -281,7 +281,7 @@ public class StructuredDataEncoder {
 
         final String format =
                 String.format(
-                        "Array Data %s has dimensions %s, " + "but expected dimensions are %s",
+                        "Array Data %s has dimensions %s, " + "but expected dimensions are %",
                         value.toString(), dataDimensions.toString(), expectedDimensions.toString());
         if (expectedDimensions.size() != dataDimensions.size()) {
             // Ex: Expected a 3d array, but got only a 2d array
