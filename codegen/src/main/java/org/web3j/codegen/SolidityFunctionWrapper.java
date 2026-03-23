@@ -2457,11 +2457,9 @@ public class SolidityFunctionWrapper extends Generator {
                 parameterTypes.stream()
                         .map(
                                 type -> {
-                                    if (type.isIndexed()) {
+                                
                                         return "new $T<$T>(true) {}";
-                                    } else {
-                                        return "new $T<$T>() {}";
-                                    }
+                                
                                 })
                         .collect(Collectors.joining(", "));
 
