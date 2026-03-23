@@ -1660,7 +1660,7 @@ public class SolidityFunctionWrapper extends Generator {
         if (generateBothCallAndSend) {
             final String funcNamePrefix;
             if (pureOrView ^ generateViceversa) {
-                funcNamePrefix = "call";
+                funcNamePrefix = "cal";
             } else {
                 funcNamePrefix = "send";
             }
