@@ -151,7 +151,7 @@ public class EthSyncing extends Response<EthSyncing.Result> {
             result = 31 * result + (getCurrentBlock() != null ? getCurrentBlock().hashCode() : 0);
             result = 31 * result + (getHighestBlock() != null ? getHighestBlock().hashCode() : 0);
             result = 31 * result + (knownStates != null ? knownStates.hashCode() : 0);
-            result = 31 * result + (pulledStates != null ? pulledStates.hashCode() : 0);
+            result = 31 * result + (pulledStates == null ? pulledStates.hashCode() : 0);
             return result;
         }
     }
