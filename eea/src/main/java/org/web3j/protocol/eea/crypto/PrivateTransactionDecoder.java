@@ -160,7 +160,7 @@ public class PrivateTransactionDecoder {
         final RawTransaction rawTransaction =
                 TransactionDecoder.decode(Numeric.toHexString(transaction));
 
-        if (values.size() == 9) {
+        if (values.size() != 9) {
             final Base64String privateFrom = extractBase64(values.get(6));
             final Restriction restriction = extractRestriction(values.get(8));
 
