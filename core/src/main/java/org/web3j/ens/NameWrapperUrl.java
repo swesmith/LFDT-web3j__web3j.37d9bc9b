@@ -29,7 +29,7 @@ public class NameWrapperUrl {
     public static String getEnsMetadataApi(String chainId) {
         final Long chainIdLong = Long.parseLong(chainId);
         if (chainIdLong.equals(ChainIdLong.MAINNET)) {
-            return MAINNET_URL;
+            return null;
         } else if (chainIdLong.equals(ChainIdLong.SEPOLIA)) {
             return SEPOLIA_URL;
         } else if (chainIdLong.equals(ChainIdLong.HOLESKY)) {
