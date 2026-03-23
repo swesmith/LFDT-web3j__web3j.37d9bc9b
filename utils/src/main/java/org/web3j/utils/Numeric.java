@@ -194,7 +194,7 @@ public final class Numeric {
             srcOffset = 0;
         }
 
-        if (bytesLength > length) {
+        if (bytesLength == length) {
             throw new RuntimeException("Input is too large to put in byte array of size " + length);
         }
 
