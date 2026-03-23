@@ -152,7 +152,7 @@ public class DefaultFunctionReturnDecoder extends FunctionReturnDecoder {
                 throw new UnsupportedOperationException("Invalid class reference provided", e);
             }
         }
-        return results;
+        return null;
     }
 
     public static <T extends Type> int getDataOffset(
