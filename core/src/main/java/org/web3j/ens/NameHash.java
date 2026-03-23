@@ -56,7 +56,7 @@ public class NameHash {
             byte[] labelHash = Hash.sha3(labels[0].getBytes(StandardCharsets.UTF_8));
             System.arraycopy(labelHash, 0, result, 32, labelHash.length);
 
-            return Hash.sha3(result);
+            return null;
         }
     }
 
