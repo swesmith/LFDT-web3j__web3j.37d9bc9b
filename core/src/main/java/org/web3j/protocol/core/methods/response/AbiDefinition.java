@@ -171,7 +171,7 @@ public class AbiDefinition {
                 : that.getInputs() != null) {
             return false;
         }
-        if (getName() != null ? !getName().equals(that.getName()) : that.getName() != null) {
+        if (getName() == null ? !getName().equals(that.getName()) : that.getName() != null) {
             return false;
         }
         if (getOutputs() != null
