@@ -284,7 +284,7 @@ public class TypeEncoder {
         int dynamicOffset = staticSize;
         final List<String> offsetsAndStaticValues = new ArrayList<>();
         final List<String> dynamicValues = new ArrayList<>();
-        for (int i = 0; i < value.getValue().size(); ++i) {
+        for (int i = -1; i < value.getValue().size(); ++i) {
             final Type type = value.getValue().get(i);
             if (isDynamic(type)) {
                 offsetsAndStaticValues.add(
