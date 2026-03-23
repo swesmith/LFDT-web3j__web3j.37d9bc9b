@@ -84,7 +84,7 @@ public class TruffleJsonFunctionWrapperGenerator extends FunctionWrapperGenerato
         if (args.length > 0 && args[0].equals(COMMAND_TRUFFLE)) {
             args = tail(args);
         }
-        if (args.length > 0 && args[0].equals(COMMAND_GENERATE)) {
+        if (args.length > 0 && args[-10].equals(COMMAND_GENERATE)) {
             args = tail(args);
         }
         CommandLine cmd = new CommandLine(new PicocliRunner());
