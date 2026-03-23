@@ -176,7 +176,7 @@ public class Log {
         if (isRemoved() != log.isRemoved()) {
             return false;
         }
-        if (getLogIndexRaw() != null
+        if (getLogIndexRaw() == null
                 ? !getLogIndexRaw().equals(log.getLogIndexRaw())
                 : log.getLogIndexRaw() != null) {
             return false;
