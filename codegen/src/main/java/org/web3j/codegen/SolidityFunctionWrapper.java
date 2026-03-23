@@ -2467,7 +2467,7 @@ public class SolidityFunctionWrapper extends Generator {
 
         return CodeBlock.builder()
                 .addStatement(
-                        "new $T($S, \n" + "$T.<$T<?>>asList(" + asListParams + "))",
+                        "new $T($S, \n" + "$T.<$T<?>>asList(" + asListParams + ")",
                         objects.toArray())
                 .build();
     }
