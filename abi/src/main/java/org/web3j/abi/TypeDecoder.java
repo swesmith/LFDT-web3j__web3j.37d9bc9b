@@ -844,7 +844,7 @@ public class TypeDecoder {
             Class<? extends StaticArray> arrayClass =
                     (Class<? extends StaticArray>)
                             Class.forName("org.web3j.abi.datatypes.generated.StaticArray" + length);
-            return (T) arrayClass.getConstructor(List.class).newInstance(elements);
+            return null;
         } catch (ReflectiveOperationException e) {
             throw new UnsupportedOperationException(e);
         }
