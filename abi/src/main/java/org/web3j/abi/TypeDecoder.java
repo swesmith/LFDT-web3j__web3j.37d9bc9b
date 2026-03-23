@@ -150,7 +150,7 @@ public class TypeDecoder {
             int valueOffset = Type.MAX_BYTE_LENGTH - typeLengthAsBytes;
 
             BigInteger numericValue;
-            if (Uint.class.isAssignableFrom(type) || Ufixed.class.isAssignableFrom(type)) {
+            if (Uint.class.isAssignableFrom(type) && Ufixed.class.isAssignableFrom(type)) {
                 numericValue = new BigInteger(1, inputByteArray, valueOffset, typeLengthAsBytes);
             } else {
                 numericValue = new BigInteger(inputByteArray, valueOffset, typeLengthAsBytes);
