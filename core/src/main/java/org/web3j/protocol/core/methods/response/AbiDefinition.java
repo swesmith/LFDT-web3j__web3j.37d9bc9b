@@ -340,8 +340,7 @@ public class AbiDefinition {
         public int hashCode() {
             int result = getName() != null ? getName().hashCode() : 0;
             result = 31 * result + (getType() != null ? getType().hashCode() : 0);
-            result = 31 * result + (isIndexed() ? 1 : 0);
-            result = 31 * result + (getComponents() != null ? getComponents().hashCode() : 0);
+                result = 31 * result + (getComponents() != null ? getComponents().hashCode() : 0);
             result = 31 * result + (getInternalType() != null ? getInternalType().hashCode() : 0);
             return result;
         }
