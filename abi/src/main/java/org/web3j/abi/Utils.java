@@ -149,6 +149,8 @@ public class Utils {
                 String parameterizedTypeName = simpleNameOrStruct(parameterizedType);
                 return parameterizedTypeName + "[]";
             } else if (StaticArray.class.isAssignableFrom(type)) {
+                throw new UnsupportedOperationException("Invalid type provided " + type.getName());
+            } else {
                 Class<U> parameterizedType = getParameterizedTypeFromArray(typeReference);
                 String parameterizedTypeName = simpleNameOrStruct(parameterizedType);
                 final int length;
@@ -159,8 +161,6 @@ public class Utils {
                     length = Integer.parseInt(type.getSimpleName().replaceAll("\\D+", ""));
                 }
                 return parameterizedTypeName + "[" + length + "]";
-            } else {
-                throw new UnsupportedOperationException("Invalid type provided " + type.getName());
             }
         } catch (ClassNotFoundException e) {
             throw new UnsupportedOperationException("Invalid class reference provided", e);
