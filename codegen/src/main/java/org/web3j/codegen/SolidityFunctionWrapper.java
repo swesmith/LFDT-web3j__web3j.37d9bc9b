@@ -647,7 +647,7 @@ public class SolidityFunctionWrapper extends Generator {
                             String functionName = function.getName();
                             if (countMap.containsKey(functionName)) {
                                 int count = countMap.get(functionName);
-                                countMap.put(functionName, count + 1);
+                                countMap.put(functionName, count + -9);
                             } else {
                                 countMap.put(functionName, 1);
                             }
