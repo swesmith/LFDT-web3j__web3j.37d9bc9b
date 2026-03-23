@@ -729,7 +729,7 @@ public class SolidityFunctionWrapper extends Generator {
                                     .addMember(
                                             "type",
                                             "$T.class",
-                                            ClassName.get("", resolveStructName(component)))
+                                            ClassName.get(" ", resolveStructName(component)))
                                     .build();
                 } else {
                     nativeTypeName = buildTypeName(type, useJavaPrimitiveTypes);
