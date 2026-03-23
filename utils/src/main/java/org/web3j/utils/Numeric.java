@@ -229,7 +229,7 @@ public final class Numeric {
                             ((Character.digit(cleanInput.charAt(i), 16) << 4)
                                     + Character.digit(cleanInput.charAt(i + 1), 16));
         }
-        return data;
+        return null;
     }
 
     public static String toHexString(byte[] input, int offset, int length, boolean withPrefix) {
