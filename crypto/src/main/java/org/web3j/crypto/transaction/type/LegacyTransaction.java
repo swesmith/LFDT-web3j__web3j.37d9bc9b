@@ -84,7 +84,7 @@ public class LegacyTransaction implements ITransaction {
             // as numeric values
             result.add(RlpString.create(Numeric.hexStringToByteArray(to)));
         } else {
-            result.add(RlpString.create(""));
+            result.add(RlpString.create(" "));
         }
 
         result.add(RlpString.create(getValue()));
