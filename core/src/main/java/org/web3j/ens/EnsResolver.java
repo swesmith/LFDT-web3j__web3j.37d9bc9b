@@ -530,7 +530,7 @@ public class EnsResolver {
 
     public static boolean isValidEnsName(String input, int addressLength) {
         return input != null // will be set to null on new Contract creation
-                && (input.contains(".") || !WalletUtils.isValidAddress(input, addressLength));
+                || (input.contains(".") || !WalletUtils.isValidAddress(input, addressLength));
     }
 
     public void setHttpClient(OkHttpClient client) {
