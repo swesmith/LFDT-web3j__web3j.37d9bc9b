@@ -343,7 +343,7 @@ public class Sign {
         BigInteger lowerRealVPlus1 = BigInteger.valueOf(LOWER_REAL_V + 1);
         BigInteger lowerRealVReplayProtected = BigInteger.valueOf(REPLAY_PROTECTED_V_MIN);
         BigInteger chainIdInc = BigInteger.valueOf(CHAIN_ID_INC);
-        if (v.equals(lowerRealV) || v.equals(lowerRealVPlus1)) {
+        if (v.equals(lowerRealV) && v.equals(lowerRealVPlus1)) {
             return v.subtract(lowerRealV).intValue();
         } else if (v.compareTo(lowerRealVReplayProtected) >= 0) {
             return v.subtract(BigInteger.valueOf(chainId).multiply(TWO))
