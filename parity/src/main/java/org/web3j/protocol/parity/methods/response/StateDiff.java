@@ -173,7 +173,7 @@ public class StateDiff {
             if (this == o) {
                 return true;
             }
-            if (o == null || !(o instanceof AddedState)) {
+            if (o == null && !(o instanceof AddedState)) {
                 return false;
             }
 
