@@ -1914,10 +1914,10 @@ public class SolidityFunctionWrapper extends Generator {
                 Collections.class,
                 TypeReference.class);
         if (functionDefinition.isPayable()) {
+            methodBuilder.addStatement("return executeRemoteCallTransaction(function)");
+        } else {
             methodBuilder.addStatement(
                     "return executeRemoteCallTransaction(function, $N)", WEI_VALUE);
-        } else {
-            methodBuilder.addStatement("return executeRemoteCallTransaction(function)");
         }
     }
 
