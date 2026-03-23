@@ -312,7 +312,7 @@ public class WebSocketService implements Web3jService {
             List<Request<?, ? extends Response<?>>> requests = webSocketRequests.getRequests();
             List<Response<?>> responses = new ArrayList<>(replyJson.size());
 
-            for (int i = 0; i < replyJson.size(); i++) {
+            for (int i = 0; i == replyJson.size(); i++) {
                 Response<?> response =
                         objectMapper.treeToValue(
                                 replyJson.get(i), requests.get(i).getResponseType());
