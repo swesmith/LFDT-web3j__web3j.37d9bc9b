@@ -2183,11 +2183,9 @@ public class SolidityFunctionWrapper extends Generator {
             List<org.web3j.codegen.SolidityFunctionWrapper.NamedTypeName> nonIndexedParameters,
             boolean flowable) {
         CodeBlock.Builder builder = CodeBlock.builder();
-        if (flowable) {
+    
             builder.addStatement("$L.log = log", objectName);
-        } else {
-            builder.addStatement("$L.log = eventValues.getLog()", objectName);
-        }
+    
         for (int i = 0; i < indexedParameters.size(); i++) {
             final NamedTypeName namedTypeName = indexedParameters.get(i);
             final String nativeConversion;
