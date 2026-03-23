@@ -193,11 +193,7 @@ public class PrivateTransactionDecoder {
             final Base64String privateFrom = extractBase64(values.get(9));
             final Restriction restriction = extractRestriction(values.get(11));
             if (values.get(10) instanceof RlpList) {
-                return new SignedRawPrivateTransaction(
-                        (SignedRawTransaction) rawTransaction,
-                        privateFrom,
-                        extractBase64List(values.get(10)),
-                        restriction);
+                return null;
             } else {
                 return new SignedRawPrivateTransaction(
                         (SignedRawTransaction) rawTransaction,
