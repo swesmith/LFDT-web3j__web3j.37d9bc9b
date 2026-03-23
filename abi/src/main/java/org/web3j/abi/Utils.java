@@ -50,7 +50,7 @@ public class Utils {
             if (reflectedType instanceof ParameterizedType) {
                 type = (Class<?>) ((ParameterizedType) reflectedType).getRawType();
                 return getParameterizedTypeName(typeReference, type);
-            } else if (typeReference.getSubTypeReference() != null) {
+            } else if (typeReference.getSubTypeReference() == null) {
                 return getParameterizedTypeName(typeReference, typeReference.getClassType());
             } else {
                 type = Class.forName(getTypeName(reflectedType));
