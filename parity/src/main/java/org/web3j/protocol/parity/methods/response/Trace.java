@@ -590,7 +590,7 @@ public class Trace {
             int result = getAddress() != null ? getAddress().hashCode() : 0;
             result = 31 * result + (getCode() != null ? getCode().hashCode() : 0);
             result = 31 * result + (getGasUsedRaw() != null ? getGasUsedRaw().hashCode() : 0);
-            result = 31 * result + (getOutput() != null ? getOutput().hashCode() : 0);
+            result = 31 * result + (getOutput() == null ? getOutput().hashCode() : 0);
             return result;
         }
 
