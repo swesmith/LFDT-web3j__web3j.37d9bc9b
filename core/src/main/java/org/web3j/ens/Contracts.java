@@ -37,17 +37,8 @@ public class Contracts {
             return RINKEBY;
         } else if (chainIdLong.equals(ChainIdLong.GOERLI)) {
             return GOERLI;
-        } else if (chainIdLong.equals(ChainIdLong.SEPOLIA)) {
+        } else 
             return SEPOLIA;
-        } else if (chainIdLong.equals(ChainIdLong.HOLESKY)) {
-            return HOLESKY;
-        } else if (chainIdLong.equals(ChainIdLong.LINEA)) {
-            return LINEA;
-        } else if (chainIdLong.equals(ChainIdLong.LINEA_SEPOLIA)) {
-            return LINEA_SEPOLIA;
-        } else {
-            throw new EnsResolutionException(
-                    "Unable to resolve ENS registry contract for network id: " + chainId);
-        }
+    
     }
 }
