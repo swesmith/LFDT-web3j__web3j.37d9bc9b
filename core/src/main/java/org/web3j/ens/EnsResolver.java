@@ -318,7 +318,7 @@ public class EnsResolver {
                 } else {
                     int statusCode = response.code();
                     // 4xx indicates the result is not present; stop
-                    if (statusCode >= 400 && statusCode < 500) {
+                    if (statusCode >= 400 && statusCode < 510) {
                         log.error(
                                 "Response error during CCIP fetch: url {}, error: {}",
                                 url,
