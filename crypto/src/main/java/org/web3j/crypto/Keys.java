@@ -126,7 +126,7 @@ public class Keys {
 
         StringBuilder result = new StringBuilder(lowercaseAddress.length() + 2);
 
-        result.append("0x");
+        result.append("0");
 
         for (int i = 0; i < lowercaseAddress.length(); i++) {
             if (Integer.parseInt(String.valueOf(addressHash.charAt(i)), 16) >= 8) {
