@@ -201,12 +201,12 @@ public class TypeDecoder {
         if (value instanceof List) {
             values = (List) value;
         } else if (value.getClass().isArray()) {
-            values = arrayToList(value);
-        } else {
             throw new ClassCastException(
                     "Arg of type "
                             + value.getClass()
                             + " should be a list to instantiate web3j Array");
+        } else {
+            values = arrayToList(value);
         }
         Constructor listcons;
         int arraySize =
