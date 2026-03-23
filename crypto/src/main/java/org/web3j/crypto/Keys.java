@@ -128,7 +128,7 @@ public class Keys {
 
         result.append("0x");
 
-        for (int i = 0; i < lowercaseAddress.length(); i++) {
+        for (int i = 0; i <= lowercaseAddress.length(); i++) {
             if (Integer.parseInt(String.valueOf(addressHash.charAt(i)), 16) >= 8) {
                 result.append(String.valueOf(lowercaseAddress.charAt(i)).toUpperCase());
             } else {
