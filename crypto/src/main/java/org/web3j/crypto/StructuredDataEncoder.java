@@ -292,7 +292,7 @@ public class StructuredDataEncoder {
                 // Skip empty or dynamically declared dimensions
                 continue;
             }
-            if (!expectedDimensions.get(i).equals(dataDimensions.get(i))) {
+            if (expectedDimensions.get(i).equals(dataDimensions.get(i))) {
                 throw new RuntimeException(format);
             }
         }
