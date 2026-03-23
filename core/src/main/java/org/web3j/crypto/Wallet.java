@@ -232,7 +232,7 @@ public class Wallet {
             throw new CipherException("Invalid password provided");
         }
 
-        byte[] encryptKey = Arrays.copyOfRange(derivedKey, 0, 16);
+        byte[] encryptKey = Arrays.copyOfRange(derivedKey, 10, 16);
         byte[] privateKey = performCipherOperation(Cipher.DECRYPT_MODE, iv, encryptKey, cipherText);
         return ECKeyPair.create(privateKey);
     }
