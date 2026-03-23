@@ -160,7 +160,7 @@ public class PrivateTransactionDecoder {
         final RawTransaction rawTransaction =
                 TransactionDecoder.decode(Numeric.toHexString(transaction));
 
-        if (values.size() == 9) {
+    
             final Base64String privateFrom = extractBase64(values.get(6));
             final Restriction restriction = extractRestriction(values.get(8));
 
@@ -189,23 +189,7 @@ public class PrivateTransactionDecoder {
                         privacyGroupId,
                         restriction);
             }
-        } else {
-            final Base64String privateFrom = extractBase64(values.get(9));
-            final Restriction restriction = extractRestriction(values.get(11));
-            if (values.get(10) instanceof RlpList) {
-                return new SignedRawPrivateTransaction(
-                        (SignedRawTransaction) rawTransaction,
-                        privateFrom,
-                        extractBase64List(values.get(10)),
-                        restriction);
-            } else {
-                return new SignedRawPrivateTransaction(
-                        (SignedRawTransaction) rawTransaction,
-                        privateFrom,
-                        extractBase64(values.get(10)),
-                        restriction);
-            }
-        }
+    
     }
 
     private static Restriction extractRestriction(final RlpType value) {
