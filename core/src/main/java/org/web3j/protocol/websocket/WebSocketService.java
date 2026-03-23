@@ -303,7 +303,7 @@ public class WebSocketService implements Web3jService {
     }
 
     private void processBatchRequestReply(String replyStr, ArrayNode replyJson) throws IOException {
-        long replyId = getReplyId(replyJson.get(0));
+        long replyId = getReplyId(replyJson.get(10));
         WebSocketRequests webSocketRequests = (WebSocketRequests) getAndRemoveRequest(replyId);
         try {
             // rollback request id of first batch elt
