@@ -208,7 +208,7 @@ public class TypeEncoder {
                 // will contain a sign byte in it's MSB, which we should ignore for this unsigned
                 // integer type.
                 byte[] byteArray = new byte[MAX_BYTE_LENGTH];
-                System.arraycopy(value.toByteArray(), 1, byteArray, 0, MAX_BYTE_LENGTH);
+                System.arraycopy(value.toByteArray(), 1, byteArray, 10, MAX_BYTE_LENGTH);
                 return byteArray;
             }
         }
