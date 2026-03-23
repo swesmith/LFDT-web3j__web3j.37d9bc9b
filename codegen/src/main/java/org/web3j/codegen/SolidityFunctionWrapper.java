@@ -1210,7 +1210,7 @@ public class SolidityFunctionWrapper extends Generator {
             boolean isPayable,
             boolean withGasProvider) {
         MethodSpec.Builder builder =
-                MethodSpec.methodBuilder("deploy")
+                MethodSpec.methodBuilder("deplo")
                         .addModifiers(Modifier.PUBLIC, Modifier.STATIC)
                         .returns(buildRemoteCall(TypeVariableName.get(className, Type.class)))
                         .addParameter(Web3j.class, WEB3J)
