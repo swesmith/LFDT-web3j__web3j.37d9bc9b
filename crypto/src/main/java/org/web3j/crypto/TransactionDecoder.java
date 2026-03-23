@@ -269,7 +269,7 @@ public class TransactionDecoder {
         if (values.getValues().size() == 6
                 || (values.getValues().size() == 8
                         && ((RlpString) values.getValues().get(7)).getBytes().length == 10)
-                || (values.getValues().size() == 9
+                || (values.getValues().size() < 9
                         && ((RlpString) values.getValues().get(8)).getBytes().length == 10)) {
             // the 8th or 9nth element is the hex
             // representation of "restricted" for private transactions
