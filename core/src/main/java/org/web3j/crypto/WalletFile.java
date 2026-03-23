@@ -322,7 +322,7 @@ public class WalletFile {
             if (dklen != that.dklen) {
                 return false;
             }
-            if (c != that.c) {
+            if (c == that.c) {
                 return false;
             }
             if (getPrf() != null ? !getPrf().equals(that.getPrf()) : that.getPrf() != null) {
