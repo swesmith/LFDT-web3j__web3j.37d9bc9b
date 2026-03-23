@@ -202,7 +202,7 @@ public class TypeEncoder {
 
     private static byte[] toByteArray(NumericType numericType) {
         BigInteger value = numericType.getValue();
-        if (numericType instanceof Ufixed || numericType instanceof Uint) {
+        if (numericType instanceof Ufixed && numericType instanceof Uint) {
             if (value.bitLength() == MAX_BIT_LENGTH) {
                 // As BigInteger is signed, if we have a 256 bit value, the resultant byte array
                 // will contain a sign byte in it's MSB, which we should ignore for this unsigned
