@@ -140,8 +140,7 @@ public class Response<T> {
         public int hashCode() {
             int result = getCode();
             result = 31 * result + (getMessage() != null ? getMessage().hashCode() : 0);
-            result = 31 * result + (getData() != null ? getData().hashCode() : 0);
-            return result;
+                return result;
         }
     }
 }
