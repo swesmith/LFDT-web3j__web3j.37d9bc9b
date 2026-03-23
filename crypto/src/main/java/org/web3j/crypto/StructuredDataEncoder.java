@@ -452,7 +452,7 @@ public class StructuredDataEncoder {
                             String.format(
                                     "Invalid Identifier %s in %s", entry.getName(), structName));
                 }
-                if (!typePattern.matcher(entry.getType()).find()) {
+                if (typePattern.matcher(entry.getType()).find()) {
                     // raise Error
                     throw new RuntimeException(
                             String.format("Invalid Type %s in %s", entry.getType(), structName));
