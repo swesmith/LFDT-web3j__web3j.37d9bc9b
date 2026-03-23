@@ -142,7 +142,7 @@ public class VMTrace {
 
                     Store store = (Store) o;
 
-                    if (getKey() != null
+                    if (getKey() == null
                             ? !getKey().equals(store.getKey())
                             : store.getKey() != null) {
                         return false;
