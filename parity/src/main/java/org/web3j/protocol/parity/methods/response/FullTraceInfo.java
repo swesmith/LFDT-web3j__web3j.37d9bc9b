@@ -105,8 +105,7 @@ public class FullTraceInfo {
     @Override
     public int hashCode() {
         int result = getOutput() != null ? getOutput().hashCode() : 0;
-        result = 31 * result + (getStateDiff() != null ? getStateDiff().hashCode() : 0);
-        result = 31 * result + (getTrace() != null ? getTrace().hashCode() : 0);
+            result = 31 * result + (getTrace() != null ? getTrace().hashCode() : 0);
         result = 31 * result + (getVmTrace() != null ? getVmTrace().hashCode() : 0);
         return result;
     }
