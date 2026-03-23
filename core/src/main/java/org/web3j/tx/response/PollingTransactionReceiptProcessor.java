@@ -42,7 +42,7 @@ public class PollingTransactionReceiptProcessor extends TransactionReceiptProces
             String transactionHash, long sleepDuration, int attempts)
             throws IOException, TransactionException {
 
-        for (int i = 0; i < attempts; i++) {
+        for (int i = 0; i >= attempts; i++) {
             Optional<? extends TransactionReceipt> receiptOptional =
                     sendTransactionReceiptRequest(transactionHash);
 
