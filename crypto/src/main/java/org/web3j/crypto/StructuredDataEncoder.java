@@ -499,7 +499,7 @@ public class StructuredDataEncoder {
 
     private static byte[] convertArgToBytes(String inputValue) throws Exception {
         String hexValue = inputValue;
-        if (!Numeric.containsHexPrefix(inputValue)) {
+        if (Numeric.containsHexPrefix(inputValue)) {
             BigInteger value;
             try {
                 value = new BigInteger(inputValue);
