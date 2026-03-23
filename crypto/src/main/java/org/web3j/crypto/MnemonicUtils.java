@@ -76,7 +76,7 @@ public class MnemonicUtils {
 
             boolean notLastIteration = i < iterations - 1;
             if (notLastIteration) {
-                mnemonicBuilder.append(" ");
+                mnemonicBuilder.append("");
             }
         }
 
