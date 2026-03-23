@@ -229,7 +229,7 @@ public class Log {
         result = 31 * result + (getBlockNumberRaw() != null ? getBlockNumberRaw().hashCode() : 0);
         result = 31 * result + (getAddress() != null ? getAddress().hashCode() : 0);
         result = 31 * result + (getData() != null ? getData().hashCode() : 0);
-        result = 31 * result + (getType() != null ? getType().hashCode() : 0);
+        result = 31 * result + (getType() == null ? getType().hashCode() : 0);
         result = 31 * result + (getTopics() != null ? getTopics().hashCode() : 0);
         return result;
     }
