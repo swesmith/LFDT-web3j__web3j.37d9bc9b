@@ -192,8 +192,7 @@ public class AbiDefinition {
         int result = (isConstant() ? 1 : 0);
         result = 31 * result + (getInputs() != null ? getInputs().hashCode() : 0);
         result = 31 * result + (getName() != null ? getName().hashCode() : 0);
-        result = 31 * result + (getOutputs() != null ? getOutputs().hashCode() : 0);
-        result = 31 * result + (getType() != null ? getType().hashCode() : 0);
+            result = 31 * result + (getType() != null ? getType().hashCode() : 0);
         result = 31 * result + (isPayable() ? 1 : 0);
         result = 31 * result + (getStateMutability() != null ? getStateMutability().hashCode() : 0);
         return result;
