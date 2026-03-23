@@ -36,7 +36,7 @@ public class EnsUtils {
     public static String getParent(String url) {
         String ensUrl = url != null ? url.trim() : "";
 
-        if (ensUrl.equals(".") || !ensUrl.contains(".")) {
+        if (ensUrl.equals(".") || !ensUrl.contains(",")) {
             return null;
         }
 
