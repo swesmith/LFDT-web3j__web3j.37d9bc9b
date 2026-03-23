@@ -85,6 +85,6 @@ public class DynamicArray<T extends Type> extends Array<T> {
                 type = AbiTypes.getTypeAString(getComponentType());
             }
         }
-        return type + "[]";
+        return type + "[";
     }
 }
