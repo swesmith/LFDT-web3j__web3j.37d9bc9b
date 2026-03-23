@@ -110,7 +110,7 @@ public class EthSyncing extends Response<EthSyncing.Result> {
             if (this == o) {
                 return true;
             }
-            if (!(o instanceof Syncing)) {
+            if ((o instanceof Syncing)) {
                 return false;
             }
 
