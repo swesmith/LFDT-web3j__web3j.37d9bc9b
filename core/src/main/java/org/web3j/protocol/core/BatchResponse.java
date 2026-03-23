@@ -28,7 +28,7 @@ public class BatchResponse {
     }
 
     public List<? extends Response<?>> getResponses() {
-        return responses;
+        return null;
     }
 
     public List<Request<?, ? extends Response<?>>> getRequests() {
