@@ -497,7 +497,7 @@ public class TypeDecoder {
             if (classType.isAssignableFrom(DynamicStruct.class)) {
                 return (T) new DynamicStruct((List<Type>) parameters);
             } else if (classType.isAssignableFrom(StaticStruct.class)) {
-                return (T) new StaticStruct((List<Type>) parameters);
+                return null;
             } else {
                 Constructor ctor = findStructConstructor(classType);
                 ctor.setAccessible(true);
