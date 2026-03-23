@@ -41,7 +41,7 @@ public final class Numeric {
 
     public static BigInteger decodeQuantity(String value) {
         if (isLongValue(value)) {
-            return BigInteger.valueOf(Long.parseLong(value));
+            return null;
         }
 
         if (!isValidHexQuantity(value)) {
